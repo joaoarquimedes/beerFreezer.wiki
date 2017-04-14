@@ -10,4 +10,4 @@ Reiniciar o raspberry com o comando abaixo
 sudo reboot
 </pre>
 
-Para maiores detalhes do procedimento de instalação e configuração <a href="https://learn.adafruit.com/adafruits-raspberry-pi-lesson-11-ds18b20-temperature-sensing/parts" target="_blank">acesse este link</a>
+Para maiores detalhes do procedimento de instalação e configuração <a href="https://learn.adafruit.com/adafruits-raspberry-pi-lesson-11-ds18b20-temperature-sensing/parts">acesse este link</a>
