@@ -51,7 +51,7 @@ SENSOR (FIO)                (PINO) RASPBERRY
   AMARELO  ........................ 7
    PRETO   ........................ 9
 
-OBS.: Entre o fio amarelo e preto possui um resistor de 4.7K
+OBS.: Entre o fio amarelo e vermelho DO SENSOR possui um resistor de 4.7K
 </pre>
 
 Ligando o sensor ao raspberry
