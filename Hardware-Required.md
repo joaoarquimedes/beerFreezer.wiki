@@ -80,3 +80,8 @@ i2c pinagem
 ### Tudo ligado
 
 ![](http://www.crop11.com.br/wiki/wp-content/uploads/2017/04/raspberry_IMG_7143.jpg)
+
+### Exemplo Display LCD
+
+![](http://www.crop11.com.br/wiki/wp-content/uploads/2017/04/raspberry_IMG_7174.jpg)
+![](http://www.crop11.com.br/wiki/wp-content/uploads/2017/04/raspberry_IMG_7164.jpg)
