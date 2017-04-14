@@ -41,3 +41,42 @@ Identificação dos pinos do relé
 
 Ligando ao raspberry
 ![](http://www.crop11.com.br/wiki/wp-content/uploads/2017/04/raspberry_IMG_7140.jpg)
+
+### Sensor de temperatura DS18B20
+
+Ligação
+<pre>
+SENSOR (FIO)                (PINO) RASPBERRY
+ VERMELHO  ........................ 1
+  AMARELO  ........................ 7
+   PRETO   ........................ 9
+
+OBS.: Entre o fio amarelo e preto possui um resistor de 4.7K
+</pre>
+
+Ligando o sensor ao raspberry
+![](http://www.crop11.com.br/wiki/wp-content/uploads/2017/04/raspberry_IMG_7129.jpg)
+![](http://www.crop11.com.br/wiki/wp-content/uploads/2017/04/raspberry_IMG_7130.jpg)
+
+### Display + i2c
+
+Primeiro há necessidade de soldar o i2c atrás do display LCD 16x2, **NESTA POSIÇÃO**
+![](http://www.crop11.com.br/wiki/wp-content/uploads/2017/04/raspberry_IMG_7104.jpg)
+![](http://www.crop11.com.br/wiki/wp-content/uploads/2017/04/raspberry_IMG_7098.jpg)
+
+Ligação do i2c
+<pre>
+I2C (PINO)                (PINO) RASPBERRY
+  GND ........................... 6
+  VCC ........................... 2
+  SDA ........................... 3
+  SCL ........................... 5
+</pre>
+
+i2c pinagem
+![](http://www.crop11.com.br/wiki/wp-content/uploads/2017/04/raspberry_IMG_7138.jpg)
+
+
+### Tudo ligado
+
+![](http://www.crop11.com.br/wiki/wp-content/uploads/2017/04/raspberry_IMG_7143.jpg)
