@@ -11,4 +11,4 @@ cd ~
 git clone https://github.com/joaoarquimedes/beerFreezer.git
 </pre>
 
-OBS.: Caso você realize a instalação em um diretório diferente do exemplo acima (/home/pi), o único arquivo que contém a referência do PATH absoluto é o arquivo <code>beerFreezer/install/init.d/beerFreezer.sh</code>
+OBS.: Caso você deseja realizar a instalação em um diretório diferente do exemplo acima (/home/pi), o único arquivo que contém a referência do PATH absoluto é o arquivo <code>beerFreezer/install/init.d/beerFreezer.sh</code>
