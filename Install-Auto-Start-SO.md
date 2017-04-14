@@ -11,6 +11,6 @@ sudo ln -s ../init.d/beerFreezer.sh S99beerFreezer
 
 Agora você pode iniciar e parar o beerFreezer da seguinte maneira
 <pre>
-/etc/init.d/beerFreezer.sh start
-/etc/init.d/beerFreezer.sh stop
+sudo /etc/init.d/beerFreezer.sh start
+sudo /etc/init.d/beerFreezer.sh stop
 </pre>
