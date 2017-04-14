@@ -6,7 +6,7 @@ cd ~
 sudo cp beerFreezer/install/init.d/beerFreezer.sh /etc/init.d/
 sudo chown root. /etc/init.d/beerFreezer.sh
 cd /etc/rc5.d/
-sudo ln -s ../init.d/beerFreezer.sh S99beerFreezer
+sudo ln -s ../init.d/beerFreezer.sh S05beerFreezer
 </pre>
 
 Agora você pode iniciar e parar o beerFreezer da seguinte maneira
