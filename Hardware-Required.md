@@ -5,7 +5,7 @@ Este projeto exige dos seguintes componentes:
 Raspberry PI 1, 2 ou 3
 ![](http://www.crop11.com.br/wiki/wp-content/uploads/2017/04/raspberry_IMG_7122.jpg)
 
-Módulo Relé 1 Canal
+Módulo Relé de 1 Canal
 ![](http://www.crop11.com.br/wiki/wp-content/uploads/2017/04/raspberry_IMG_7111.jpg)
 
 Sensor de temperatura DS18B20
@@ -19,3 +19,25 @@ Display LCD 16x2
 
 i2c para LCD 16x2
 ![](http://www.crop11.com.br/wiki/wp-content/uploads/2017/04/raspberry_IMG_7098.jpg)
+
+
+## Ligando os componentes
+
+### Tabela de GPIO do Raspberry
+![](http://www.crop11.com.br/wiki/wp-content/uploads/2017/04/raspberry_header_pinout.jpg)
+
+### Relé
+
+Ligação
+<pre>
+RELÉ (PINO)                (PINO) RASPBERRY
+  IN  ........................... 11
+  GND ........................... 14
+  VCC ........................... 4
+</pre>
+
+Identificação dos pinos do relé
+![](http://www.crop11.com.br/wiki/wp-content/uploads/2017/04/raspberry_IMG_7115.jpg)
+
+Ligando ao raspberry
+![](http://www.crop11.com.br/wiki/wp-content/uploads/2017/04/raspberry_IMG_7140.jpg)
