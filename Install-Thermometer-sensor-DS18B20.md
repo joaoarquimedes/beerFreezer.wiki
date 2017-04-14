@@ -5,4 +5,7 @@ Editar o arquivo (<code>sudo nano /boot/config.txt</code>) e adicionar a linha a
 dtoverlay=w1-gpio
 </pre>
 
-Reiniciar o raspberry (<code>sudo reboot</code>)
+Reiniciar o raspberry com o comando abaixo
+<pre>
+sudo reboot
+</pre>
