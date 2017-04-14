@@ -2,6 +2,7 @@
 
 Para iniciar o beerFreezer automaticamente junto com Raspberry assim que ele for ligado, basta seguir os passos abaixo
 <pre>
+cd ~
 sudo cp beerFreezer/install/init.d/beerFreezer.sh /etc/init.d/
 sudo chown root. /etc/init.d/beerFreezer.sh
 cd /etc/rc5.d/
