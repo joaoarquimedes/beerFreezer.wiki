@@ -5,7 +5,7 @@ Para habilitar o servidor Web para acesso aos gráficos, basta instalar o Apache
 sudo apt-get install apache2 php5 -y
 </pre>
 
-Configurar o vHost do arquivo <code>sudo nano/etc/apache2/sites-enabled/000-default.conf</code> para o diretório Web do beerFreezer. Exemplo:
+Configurar o vHost do arquivo <code>sudo nano /etc/apache2/sites-enabled/000-default.conf</code> para o diretório Web do beerFreezer. Exemplo:
 ````
 <VirtualHost *:80>
     ServerAdmin webmaster@localhost
